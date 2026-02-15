@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>LandX</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+<header class="nav">
+  <div class="logo">Land<span>X</span></div>
+
+  <nav>
+    <a href="#features" data-i18n="nav_features">Features</a>
+    <a href="#demo" data-i18n="nav_demo">Demo</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+
+  <div class="right">
+    <select id="langSelect" class="lang">
+      <option value="en">English</option>
+      <option value="te">తెలుగు</option>
+    </select>
+    <a class="btn" href="#contact" data-i18n="nav_get_started">Get Started</a>
+  </div>
+</header>
+
+<main class="hero">
+  <h1 data-i18n="hero_title">LandX — Real Estate Automation AI</h1>
+  <p data-i18n="hero_desc">
+    Capture leads, auto-reply, qualify buyers, schedule visits and follow-ups — 24/7.
+  </p>
+
+  <div class="cta">
+    <a class="btn" href="#demo" data-i18n="try_demo">Try Demo</a>
+    <a class="btn ghost" href="#features" data-i18n="see_features">See Features</a>
+  </div>
+</main>
+
+<section id="features" class="section">
+  <h2 data-i18n="features_title">What LandX Automates</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3 data-i18n="f1_title">Lead Capture</h3>
+      <p data-i18n="f1_desc">Collect name, phone, budget, and location automatically.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="f2_title">Instant Replies</h3>
+      <p data-i18n="f2_desc">Answers questions and sends property details quickly.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="f3_title">Lead Qualification</h3>
+      <p data-i18n="f3_desc">Understands requirements and filters serious customers.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="f4_title">Follow-ups</h3>
+      <p data-i18n="f4_desc">Reminds customers and increases conversions.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="f5_title">Visit Scheduling</h3>
+      <p data-i18n="f5_desc">Suggests time slots and confirms bookings.</p>
+    </div>
+    <div class="card">
+      <h3 data-i18n="f6_title">Reports</h3>
+      <p data-i18n="f6_desc">Daily/weekly lead summaries for your business.</p>
+    </div>
+  </div>
+</section>
+
+<section id="demo" class="section">
+  <h2 data-i18n="demo_title">Chat Demo</h2>
+  <p class="muted" data-i18n="demo_desc">Front-end demo. Next we connect real AI backend.</p>
+
+  <div class="chat">
+    <div id="chatBox" class="chatbox"></div>
+
+    <div class="row">
+      <input id="msg" data-i18n-placeholder="demo_placeholder" placeholder="Ask: 2BHK under 50L in Tirupati..." />
+      <button class="btn" onclick="sendMsg()" data-i18n="send_btn">Send</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2 data-i18n="contact_title">Contact</h2>
+  <p class="muted" data-i18n="contact_desc">Add your phone/email later.</p>
+
+  <div class="card">
+    <p><b data-i18n="email_label">Email:</b> yourname@email.com</p>
+    <p><b data-i18n="phone_label">Phone:</b> +91 XXXXXXXXXX</p>
+  </div>
+</section>
+
+<footer class="footer">© <span id="yr"></span> LandX</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
